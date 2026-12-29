@@ -9,6 +9,15 @@ PurePic（原名 Preview Lite）是一款只读看图、不修改原图的 Windo
 - 可执行文件 `PurePic.exe`（单文件绿色版，x64，约 314 KB，免安装、无需 .NET 运行时或第三方解码器）见 [Releases](../../releases/latest)。
 - 源码、使用说明、图标设计存档与截图都在本仓库中。
 
+## 捐助支持
+
+如果这些软件对你有帮助，欢迎自愿扫码打赏，请作者喝杯咖啡。打赏完全出于自愿，不影响软件的使用，也不改变本项目的许可条款。
+
+| 微信赞赏 | 支付宝 |
+| :---: | :---: |
+| <img src="assets/donate/wechat.png" width="240" alt="微信赞赏码"> | <img src="assets/donate/alipay.png" width="240" alt="支付宝收款码"> |
+| 微信扫一扫 | 支付宝扫一扫 |
+
 ## 9.2 更新（PurePic）
 
 1. **修正整页适应偶发轻微放大、方向键变滚动**：根因是 `ImageCanvas.ComputeFitZoom()` 为避免短边露出 1px 细线，允许最多 2 个物理像素的铺满（cover）修正；旧 `IsOverflowing` 只按 `scaledW > vw + 0.6 || scaledH > vh + 0.6` 判断，没有区分整页适应状态，当某张图片的取整偏差落在约 0.6–2 物理像素区间时，会被误判为画面溢出，方向键便从翻页变成滚动，而界面状态仍是“整页适应”。现在 `IsOverflowing` 在 `_fitMode` 下恒返回 `false`：整页适应（含缓存后的铺满修正）方向键恒翻页；实际大小或自定义缩放后若确实放大超出窗口，方向键与鼠标平移仍按原有规则滚动。
