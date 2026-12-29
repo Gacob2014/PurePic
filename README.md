@@ -395,3 +395,8 @@ powershell -ExecutionPolicy Bypass -File .\src\build.ps1
 - [使用说明.md](使用说明.md) — 快捷键表、鼠标手势、文字选择/复制、窗口缩放规则、打印页面设置/属性/预览步骤与常见问题。
 - [PurePic使用说明.pdf](PurePic使用说明.pdf) — 排版好的 PDF 版使用说明（便于打印/分享）。
 
+---
+
+## 版权与许可
+
+© 2026 **Gacob2014**. 保留所有权利（All rights reserved）。本仓库中的源代码、可执行文件、图标、文档与截图均为作者原创作品，未经书面许可不得复制、分发、修改或用于商业用途。详见 [LICENSE](LICENSE)。

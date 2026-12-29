@@ -1,3 +1,4 @@
+// PurePic © 2026 Gacob2014. All rights reserved.
 using System;
 using System.Reflection;
 using System.Windows;
@@ -6,8 +7,8 @@ using System.Windows.Threading;
 [assembly: AssemblyTitle("PurePic")]
 [assembly: AssemblyDescription("PurePic - 轻量图片浏览器（只读查看，不修改原图）")]
 [assembly: AssemblyProduct("PurePic")]
-[assembly: AssemblyCompany("PurePic")]
-[assembly: AssemblyCopyright("Copyright © 2026")]
+[assembly: AssemblyCompany("Gacob2014")]
+[assembly: AssemblyCopyright("Copyright © 2026 Gacob2014. All rights reserved.")]
 [assembly: AssemblyVersion("9.2.0.0")]
 [assembly: AssemblyFileVersion("9.2.0.0")]
 [assembly: AssemblyInformationalVersion("9.2.0")]
